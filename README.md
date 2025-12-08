@@ -1,5 +1,4 @@
 # Blood Bank Management System
-![developer](https://img.shields.io/badge/Developed%20By%20%3A-Bolnidi20%Manikanta-red)
 
 An end-to-end Django application that helps organisations digitise their blood bank processes. It centralises donor, patient, inventory, and request management so administrators can keep stock levels accurate and respond to demand quickly.
 
@@ -101,6 +100,6 @@ An end-to-end Django application that helps organisations digitise their blood b
 I am continuously improving this project and would love to hear from you. Feel free to reach out with suggestions, bug reports, or collaboration ideas:
 
 - Email: [manikanta.bolnidi@gmail.com](mailto:rshyamsingh106@gmail.com)
-- LinkedIn: [Ravi Shyam Singh](https://www.linkedin.com/in/bolnidi-Manikanta/)
+- LinkedIn: [Bolnidi Manikanta](https://www.linkedin.com/in/bolnidi-Manikanta/)
 
 Thank you for supporting the Blood Bank Management System project.
