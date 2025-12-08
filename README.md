@@ -1,5 +1,5 @@
 # Blood Bank Management System
-![developer](https://img.shields.io/badge/Developed%20By%20%3A-Ravi%20Shyam%20Singh-red)
+![developer](https://img.shields.io/badge/Developed%20By%20%3A-Bolnidi%Manikanta-red)
 
 An end-to-end Django application that helps organisations digitise their blood bank processes. It centralises donor, patient, inventory, and request management so administrators can keep stock levels accurate and respond to demand quickly.
 
@@ -34,7 +34,7 @@ An end-to-end Django application that helps organisations digitise their blood b
 ## Getting Started
 1. **Clone the repository**
 	```bash
-	git clone https://github.com/Ravishyamsingh/Online-blood-donation.git
+	git clone https://github.com/BolnidiManikanta/Online-blood-donation.git
 	cd Online-blood-donation
 	```
 2. **Create and activate a virtual environment (recommended)**
@@ -100,7 +100,7 @@ An end-to-end Django application that helps organisations digitise their blood b
 ## Feedback
 I am continuously improving this project and would love to hear from you. Feel free to reach out with suggestions, bug reports, or collaboration ideas:
 
-- Email: [rshyamsingh106@gmail.com](mailto:rshyamsingh106@gmail.com)
-- LinkedIn: [Ravi Shyam Singh](https://www.linkedin.com/in/ravishyamsingh/)
+- Email: [manikanta.bolnidi@gmail.com](mailto:rshyamsingh106@gmail.com)
+- LinkedIn: [Ravi Shyam Singh](https://www.linkedin.com/in/bolnidi-Manikanta/)
 
 Thank you for supporting the Blood Bank Management System project.
